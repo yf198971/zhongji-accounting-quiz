@@ -13,6 +13,11 @@ work/
 *.asar
 *.zip
 
+# 题库数据（含真题整理，不入库；本地运行需自行放置）
+questions.json
+knowledge-map.json
+parse_report.txt
+
 # 工具与会话数据
 .workbuddy/
 

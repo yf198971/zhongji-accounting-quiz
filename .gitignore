@@ -1,0 +1,21 @@
+# 依赖与构建产物
+node_modules/
+dist/
+*.log
+
+# 打包产物（含超过 GitHub 100MB 上限的安装包，不入库）
+release/
+release2/
+release-v*/
+work/
+*.exe
+*.blockmap
+*.asar
+*.zip
+
+# 工具与会话数据
+.workbuddy/
+
+# 系统文件
+.DS_Store
+Thumbs.db
